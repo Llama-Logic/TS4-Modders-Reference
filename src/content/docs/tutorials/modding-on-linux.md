@@ -164,7 +164,7 @@ With Studio open, you will be directed towards the Settings menu. Please *desel
 Now you need to add your filepath to the game installation. Provided you installed via Steam, the path should look something like:
 
 ```
-/home/yourusername/local/share/Steam/steamapps/common/The Sims 4
+/home/yourusername/.local/share/Steam/steamapps/common/The Sims 4
 ```
 
 To make it so that Sims 4 Studio will automatically open package files when you click on them, you will need to take an additional step. During the Sims 4 Studio installation process, WINE should have automatically created a shortcut in your Menu. Navigate to that shortcut now.
@@ -198,6 +198,8 @@ Finding the filepath to your mods folder is a bit more of a pain than getting th
 ```
 /home/yourusername/.steam/steam/steamapps/compatdata/1222670/pfx/drive_c/users/steamuser/My Documents/Electronic Arts/The Sims 4
 ```
+
+That's the path for the default Steam library. If you installed the game to a library on another drive, the `steamapps/compatdata/1222670` folder is in that library instead. For Flatpak or Snap Steam, this **[Proton path converter](https://steamvaults.org/tools/proton-path-converter#path=%25USERPROFILE%25%5CDocuments%5CElectronic+Arts%5CThe+Sims+4&app=1222670&steam=flatpak)** shows the full path.
 
 Linux has something called a "symbolic link" that is a kind of super shortcut that you can use to get here faster. Click on the Sims 4 folder where your mods and saves live (in the pseudo "Documents" as per the previous codeblock) and hit "CTRL+M" to create a symbolic link. The symbolic link can be dragged anywhere you would like it to go. You can also create symbolic links from the Terminal.
 
